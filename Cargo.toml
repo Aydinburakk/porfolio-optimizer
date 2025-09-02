@@ -1,8 +1,0 @@
-[workspace]
-members = ["crates/core", "bin/cli"]
-resolver = "2"
-
-[workspace.package]
-edition = "2021"
-license = "MIT"
-authors = ["Burak AYDIN"]
