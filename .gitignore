@@ -1,0 +1,15 @@
+# Rust
+/target
+**/*.rs.bk
+
+# IDE
+/.idea
+.vscode/
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
